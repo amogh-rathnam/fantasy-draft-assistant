@@ -1,0 +1,465 @@
+{
+  "version": 1,
+  "rules": {
+    "manager": "demo-manager",
+    "my_slot": 3,
+    "teams": 8,
+    "rounds": 12,
+    "dynasty": true,
+    "quarterbacks": 1,
+    "ppr": 1,
+    "starters": {
+      "QB": 1,
+      "RB": 2,
+      "WR": 3,
+      "TE": 1
+    },
+    "flex_slots": 2,
+    "slot_names": {
+      "1": "Cedar",
+      "2": "Birch",
+      "3": "Spruce",
+      "4": "Fir",
+      "5": "Larch",
+      "6": "Aspen",
+      "7": "Ash",
+      "8": "Willow"
+    }
+  },
+  "board": [
+    {
+      "name": "Casey Lane",
+      "norm": "casey lane",
+      "pos": "WR",
+      "value": 9900,
+      "age": 24,
+      "rank": 1,
+      "team": "DEMO",
+      "sleeper_id": "P1"
+    },
+    {
+      "name": "Avery Grant",
+      "norm": "avery grant",
+      "pos": "RB",
+      "value": 9700,
+      "age": 22,
+      "rank": 2,
+      "team": "DEMO",
+      "sleeper_id": "P2"
+    },
+    {
+      "name": "Jules Boone",
+      "norm": "jules boone",
+      "pos": "WR",
+      "value": 9400,
+      "age": 25,
+      "rank": 3,
+      "team": "DEMO",
+      "sleeper_id": "P3"
+    },
+    {
+      "name": "Riley Blake",
+      "norm": "riley blake",
+      "pos": "RB",
+      "value": 9200,
+      "age": 24,
+      "rank": 4,
+      "team": "DEMO",
+      "sleeper_id": "P4"
+    },
+    {
+      "name": "Jordan Finch",
+      "norm": "jordan finch",
+      "pos": "QB",
+      "value": 8900,
+      "age": 26,
+      "rank": 5,
+      "team": "DEMO",
+      "sleeper_id": "P5"
+    },
+    {
+      "name": "Sam Reed",
+      "norm": "sam reed",
+      "pos": "TE",
+      "value": 8100,
+      "age": 25,
+      "rank": 6,
+      "team": "DEMO",
+      "sleeper_id": "P6"
+    },
+    {
+      "name": "Morgan Ellis",
+      "norm": "morgan ellis",
+      "pos": "WR",
+      "value": 7800,
+      "age": 23,
+      "rank": 7,
+      "team": "DEMO",
+      "sleeper_id": "P7"
+    },
+    {
+      "name": "Taylor Hayes",
+      "norm": "taylor hayes",
+      "pos": "RB",
+      "value": 7300,
+      "age": 23,
+      "rank": 8,
+      "team": "DEMO",
+      "sleeper_id": "P8"
+    },
+    {
+      "name": "Alex Ford",
+      "norm": "alex ford",
+      "pos": "QB",
+      "value": 6900,
+      "age": 25,
+      "rank": 9,
+      "team": "DEMO",
+      "sleeper_id": "P9"
+    },
+    {
+      "name": "Drew Gray",
+      "norm": "drew gray",
+      "pos": "TE",
+      "value": 6300,
+      "age": 24,
+      "rank": 10,
+      "team": "DEMO",
+      "sleeper_id": "P10"
+    },
+    {
+      "name": "Cameron Holt",
+      "norm": "cameron holt",
+      "pos": "WR",
+      "value": 6200,
+      "age": 22,
+      "rank": 11,
+      "team": "DEMO",
+      "sleeper_id": "P11"
+    },
+    {
+      "name": "Jamie Low",
+      "norm": "jamie low",
+      "pos": "RB",
+      "value": 6100,
+      "age": 27,
+      "rank": 12,
+      "team": "DEMO",
+      "sleeper_id": "P12"
+    },
+    {
+      "name": "Leslie Knox",
+      "norm": "leslie knox",
+      "pos": "WR",
+      "value": 5900,
+      "age": 25,
+      "rank": 13,
+      "team": "DEMO",
+      "sleeper_id": "P13"
+    },
+    {
+      "name": "Sasha Wynn",
+      "norm": "sasha wynn",
+      "pos": "TE",
+      "value": 5600,
+      "age": 25,
+      "rank": 14,
+      "team": "DEMO",
+      "sleeper_id": "P14"
+    },
+    {
+      "name": "Devon Bell",
+      "norm": "devon bell",
+      "pos": "WR",
+      "value": 5300,
+      "age": 22,
+      "rank": 15,
+      "team": "DEMO",
+      "sleeper_id": "P15"
+    },
+    {
+      "name": "Reese Cole",
+      "norm": "reese cole",
+      "pos": "RB",
+      "value": 5100,
+      "age": 23,
+      "rank": 16,
+      "team": "DEMO",
+      "sleeper_id": "P16"
+    },
+    {
+      "name": "Hayden Lake",
+      "norm": "hayden lake",
+      "pos": "QB",
+      "value": 4900,
+      "age": 27,
+      "rank": 17,
+      "team": "DEMO",
+      "sleeper_id": "P17"
+    },
+    {
+      "name": "Robin Wells",
+      "norm": "robin wells",
+      "pos": "WR",
+      "value": 4700,
+      "age": 24,
+      "rank": 18,
+      "team": "DEMO",
+      "sleeper_id": "P18"
+    },
+    {
+      "name": "Dylan Wren",
+      "norm": "dylan wren",
+      "pos": "RB",
+      "value": 4650,
+      "age": 24,
+      "rank": 19,
+      "team": "DEMO",
+      "sleeper_id": "P19"
+    },
+    {
+      "name": "Bailey Voss",
+      "norm": "bailey voss",
+      "pos": "TE",
+      "value": 4300,
+      "age": 24,
+      "rank": 20,
+      "team": "DEMO",
+      "sleeper_id": "P20"
+    },
+    {
+      "name": "Quinn West",
+      "norm": "quinn west",
+      "pos": "WR",
+      "value": 4200,
+      "age": 22,
+      "rank": 21,
+      "team": "DEMO",
+      "sleeper_id": "P21"
+    },
+    {
+      "name": "Terry Ray",
+      "norm": "terry ray",
+      "pos": "QB",
+      "value": 3900,
+      "age": 25,
+      "rank": 22,
+      "team": "DEMO",
+      "sleeper_id": "P22"
+    },
+    {
+      "name": "Frankie Rowe",
+      "norm": "frankie rowe",
+      "pos": "RB",
+      "value": 3840,
+      "age": 26,
+      "rank": 23,
+      "team": "DEMO",
+      "sleeper_id": "P23"
+    },
+    {
+      "name": "Shawn Park",
+      "norm": "shawn park",
+      "pos": "WR",
+      "value": 3500,
+      "age": 21,
+      "rank": 24,
+      "team": "DEMO",
+      "sleeper_id": "P24"
+    }
+  ],
+  "picks": [
+    {
+      "pick_no": 1,
+      "round": 1,
+      "draft_slot": 1,
+      "picked_by": "manager-1",
+      "player_id": "P1",
+      "metadata": {
+        "first_name": "Casey",
+        "last_name": "Lane",
+        "position": "WR"
+      }
+    },
+    {
+      "pick_no": 2,
+      "round": 1,
+      "draft_slot": 2,
+      "picked_by": "manager-2",
+      "player_id": "P2",
+      "metadata": {
+        "first_name": "Avery",
+        "last_name": "Grant",
+        "position": "RB"
+      }
+    },
+    {
+      "pick_no": 3,
+      "round": 1,
+      "draft_slot": 3,
+      "picked_by": "demo-manager",
+      "player_id": "P3",
+      "metadata": {
+        "first_name": "Jules",
+        "last_name": "Boone",
+        "position": "WR"
+      }
+    },
+    {
+      "pick_no": 4,
+      "round": 1,
+      "draft_slot": 4,
+      "picked_by": "manager-4",
+      "player_id": "P4",
+      "metadata": {
+        "first_name": "Riley",
+        "last_name": "Blake",
+        "position": "RB"
+      }
+    },
+    {
+      "pick_no": 5,
+      "round": 1,
+      "draft_slot": 5,
+      "picked_by": "manager-5",
+      "player_id": "P5",
+      "metadata": {
+        "first_name": "Jordan",
+        "last_name": "Finch",
+        "position": "QB"
+      }
+    },
+    {
+      "pick_no": 6,
+      "round": 1,
+      "draft_slot": 6,
+      "picked_by": "manager-6",
+      "player_id": "P6",
+      "metadata": {
+        "first_name": "Sam",
+        "last_name": "Reed",
+        "position": "TE"
+      }
+    },
+    {
+      "pick_no": 7,
+      "round": 1,
+      "draft_slot": 7,
+      "picked_by": "manager-7",
+      "player_id": "P7",
+      "metadata": {
+        "first_name": "Morgan",
+        "last_name": "Ellis",
+        "position": "WR"
+      }
+    },
+    {
+      "pick_no": 8,
+      "round": 1,
+      "draft_slot": 8,
+      "picked_by": "manager-8",
+      "player_id": "P8",
+      "metadata": {
+        "first_name": "Taylor",
+        "last_name": "Hayes",
+        "position": "RB"
+      }
+    },
+    {
+      "pick_no": 9,
+      "round": 2,
+      "draft_slot": 8,
+      "picked_by": "manager-8",
+      "player_id": "P9",
+      "metadata": {
+        "first_name": "Alex",
+        "last_name": "Ford",
+        "position": "QB"
+      }
+    },
+    {
+      "pick_no": 10,
+      "round": 2,
+      "draft_slot": 7,
+      "picked_by": "manager-7",
+      "player_id": "P10",
+      "metadata": {
+        "first_name": "Drew",
+        "last_name": "Gray",
+        "position": "TE"
+      }
+    },
+    {
+      "pick_no": 11,
+      "round": 2,
+      "draft_slot": 6,
+      "picked_by": "manager-6",
+      "player_id": "P12",
+      "metadata": {
+        "first_name": "Jamie",
+        "last_name": "Low",
+        "position": "RB"
+      }
+    },
+    {
+      "pick_no": 12,
+      "round": 2,
+      "draft_slot": 5,
+      "picked_by": "manager-5",
+      "player_id": "P11",
+      "metadata": {
+        "first_name": "Cameron",
+        "last_name": "Holt",
+        "position": "WR"
+      }
+    },
+    {
+      "pick_no": 13,
+      "round": 2,
+      "draft_slot": 4,
+      "picked_by": "manager-4",
+      "player_id": "P14",
+      "metadata": {
+        "first_name": "Sasha",
+        "last_name": "Wynn",
+        "position": "TE"
+      }
+    },
+    {
+      "pick_no": 14,
+      "round": 2,
+      "draft_slot": 3,
+      "picked_by": "demo-manager",
+      "player_id": "P13",
+      "metadata": {
+        "first_name": "Leslie",
+        "last_name": "Knox",
+        "position": "WR"
+      }
+    },
+    {
+      "pick_no": 15,
+      "round": 2,
+      "draft_slot": 2,
+      "picked_by": "manager-2",
+      "player_id": "P16",
+      "metadata": {
+        "first_name": "Reese",
+        "last_name": "Cole",
+        "position": "RB"
+      }
+    },
+    {
+      "pick_no": 16,
+      "round": 2,
+      "draft_slot": 1,
+      "picked_by": "manager-1",
+      "player_id": "P15",
+      "metadata": {
+        "first_name": "Devon",
+        "last_name": "Bell",
+        "position": "WR"
+      }
+    }
+  ]
+}

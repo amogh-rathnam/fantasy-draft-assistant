@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fantasy-draft-assistant"
+version = "0.2.0"
+description = "Sleeper draft analytics with explainable player rankings and offline replay"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+draft-assistant = "fantasy_draft.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["fantasy_draft*"]
+
+[tool.setuptools.package-data]
+fantasy_draft = ["sample.snapshot.json"]

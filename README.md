@@ -1,21 +1,40 @@
 # Fantasy Draft Assistant
 
-A terminal companion for Sleeper snake drafts. It tracks the draft clock, removes picked players from the board, and ranks available players using FantasyCalc values, roster needs, and positional scarcity.
+[![Checks](https://github.com/amogh-rathnam/fantasy-draft-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/amogh-rathnam/fantasy-draft-assistant/actions/workflows/ci.yml)
 
-## Try it offline
+A Sleeper draft companion that turns live player values into roster-aware recommendations. It explains each top pick using factors such as unfilled positions, the drop to the next player in a tier, and how long you wait before picking again.
 
-Requires Python 3.10+ and uses only the standard library. The demo uses fictional players and runs the same ranking and rendering as live mode.
+## Replay a draft offline
 
-```sh
-python3 draft_assistant.py --demo
-```
-
-## Follow a live draft
+Requires Python 3.10+ and uses the standard library at runtime.
 
 ```sh
-python3 draft_assistant.py --draft DRAFT_ID --user YOUR_SLEEPER_USERNAME
+python -m pip install .
+draft-assistant --demo --at 5
+draft-assistant --demo --at 14
+draft-assistant --demo --at 14 --format json
 ```
 
-Use the numeric ID from the Sleeper draft URL. For a one-time snapshot, add `--once`. The default polling interval is eight seconds. The assistant reads public draft and player-value data and does not submit picks. Optional age adjustments read a local Sleeper player cache named `players_nfl.json`.
+The fixture follows eight fictional teams through two rounds. At pick 5, the sample recommends Sam Reed because the roster needs a tight end, the next tight end is valued 22% lower, and the next turn is eight picks away. At pick 14, the sample has filled another roster spot and the recommendations are recomputed.
 
-The recommendation logic uses a baseline lineup of one QB, two RBs, three WRs, one TE, and two flex spots. Draft order and available league scoring details are discovered from Sleeper. Account names and historic drafts are not included.
+## Run live or save a replay
+
+```sh
+draft-assistant --draft DRAFT_ID --user SLEEPER_USERNAME
+draft-assistant --draft DRAFT_ID --user SLEEPER_USERNAME \
+  --once --save-snapshot league.snapshot.json
+draft-assistant --replay league.snapshot.json --at 12
+```
+
+Supply the numeric ID from the Sleeper draft URL. The default interval is eight seconds. The clock projects future turns using the snake order. The roster uses the recorded owner of each completed pick, including traded picks. Snapshots can contain team identifiers and names. The repo ignores `*.snapshot.json` by default and includes an exception for its fictional fixture.
+
+## Engineering
+
+- **Provider adapters** load Sleeper settings and picks separately from FantasyCalc player values. A failed value refresh keeps the last working board.
+- **Draft model** computes roster and clock state while handling duplicate or missing pick events. The same model accepts live data and versioned local snapshots.
+- **Recommendation engine** scores available players deterministically and returns the reasons alongside each score.
+- **Output** supports a terminal view or machine-readable JSON without terminal escape codes.
+
+```sh
+python -m unittest discover -s tests -v
+```
